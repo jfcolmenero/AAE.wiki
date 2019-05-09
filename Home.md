@@ -1,16 +1,28 @@
 # Agnostic Authorization Engine
 
-Authorization Field: Defines a field name and a list of posible values this field can take.
+## Authorization Field
 
-Authorization Object: Defines a grouping of Authorization Fields.
+Defines a field name and a list of posible values this field can take.
 
-Authorization: Defines an instance of an Authorization Objects. That is to say, defines a list of fields with an assigned value to anyone of them.
+## Authorization Object
 
-Profile: Defines a grouping of Authorizations.
+Defines a grouping of Authorization Fields.
 
-User Master Record: Defines a group of authorizations (identified by its hascode). These list is assigned to a userId. When a user gets an assinment profile, its User Master Record is populated with all the Authorizations listed in this Profile.
+## Authorization
 
-Authorization Group: defines the top object for the authorization hierarchy. It groups 1 or many Authorization Objects.
+Defines an instance of an Authorization Objects. That is to say, defines a list of fields with an assigned value to anyone of them.
+
+## Profile
+
+Defines a grouping of Authorizations.
+
+## User Master Record
+
+Defines a group of authorizations (identified by its hascode). These list is assigned to a userId. When a user gets an assinment profile, its User Master Record is populated with all the Authorizations listed in this Profile.
+
+A## uthorization Group
+
+Defines the top object for the authorization hierarchy. It groups 1 or many Authorization Objects.
 
 # Authorization Context
 
