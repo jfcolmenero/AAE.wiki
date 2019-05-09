@@ -2,7 +2,9 @@
 
 AAE implements a client / server software component that would help to semantically define general (and dinamical) authorizations that can be used by software developers to protect access to privileged resources inside a program flow.
 
-Disclaimer: AAE is only an scaffolding exercise, it not recommended at all to be used as it is in any production environment.
+AAE is only an scaffolding exercise, it not recommended at all to be used as it is in any production environment.
+
+Disclaimer: 
 
 AAE IS DISTRIBUTED IN THE HOPE THAT IT WILL BE USEFUL, BUT WITHOUT ANY WARRANTY. IT IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED. 
 
